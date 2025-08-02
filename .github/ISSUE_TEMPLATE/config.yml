@@ -1,0 +1,29 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 General Discussion
+    url: https://github.com/yuis-ice/react-image-editor/discussions/categories/general
+    about: Ask questions, share ideas, or discuss general topics about React Image Editor
+
+  - name: 🚀 Show and Tell
+    url: https://github.com/yuis-ice/react-image-editor/discussions/categories/show-and-tell
+    about: Share projects, demos, or creative uses of React Image Editor
+
+  - name: 💡 Ideas & Suggestions
+    url: https://github.com/yuis-ice/react-image-editor/discussions/categories/ideas
+    about: Share ideas and suggestions for new features or improvements
+
+  - name: 🆘 Help & Support
+    url: https://github.com/yuis-ice/react-image-editor/discussions/categories/q-a
+    about: Get help with setup, usage, or troubleshooting
+
+  - name: 🗺️ Project Roadmap
+    url: https://github.com/yuis-ice/react-image-editor/discussions/categories/roadmap
+    about: View and discuss the project roadmap and upcoming features
+
+  - name: 📖 Documentation Issue
+    url: https://github.com/yuis-ice/react-image-editor/issues/new?labels=documentation&template=bug_report.yml&title=%5BDocs%5D%3A+
+    about: Report issues with documentation or suggest documentation improvements
+
+  - name: 🔒 Security Issue
+    url: mailto:yuis.ice@example.com
+    about: Please email security vulnerabilities privately instead of creating public issues

@@ -1,0 +1,164 @@
+name: ✨ Feature Request
+description: Suggest a new feature or enhancement for React Image Editor
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting a new feature! ✨
+        
+        Please provide detailed information about your feature request.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-flight Checklist
+      description: Please ensure you have completed the following
+      options:
+        - label: I have searched the existing issues to make sure this feature hasn't been requested yet
+          required: true
+        - label: I have checked the [project roadmap](https://github.com/yuis-ice/react-image-editor/discussions/categories/roadmap) to see if this is already planned
+          required: true
+        - label: I have read the [Contributing Guidelines](https://github.com/yuis-ice/react-image-editor/blob/main/CONTRIBUTING.md)
+          required: true
+
+  - type: dropdown
+    id: feature-type
+    attributes:
+      label: Feature Category
+      description: What type of feature are you requesting?
+      options:
+        - Image Filters & Effects
+        - Image Transformations
+        - File Format Support
+        - User Interface Enhancement
+        - Performance Improvement
+        - Accessibility Feature
+        - Developer Experience
+        - Integration & API
+        - Other (please specify)
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: Is your feature request related to a problem? Please describe the problem you're trying to solve
+      placeholder: "I'm always frustrated when... / It would be helpful if... / Users need..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the solution you'd like to see implemented
+      placeholder: "I would like to see... / The feature should work like... / When users click..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative Solutions
+      description: Describe any alternative solutions or workarounds you've considered
+      placeholder: "Alternatively, we could... / I've tried... / Other similar tools..."
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority Level
+      description: How important is this feature to you?
+      options:
+        - Low - Nice to have
+        - Medium - Would improve my workflow
+        - High - Essential for my use case
+        - Critical - Blocking my project
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use Case & User Story
+      description: Describe your specific use case and how this feature would help
+      placeholder: |
+        As a [type of user], I want [goal] so that [benefit].
+        
+        Example scenario:
+        1. User uploads a photo
+        2. User wants to apply [specific feature]
+        3. User expects [specific result]
+    validations:
+      required: true
+
+  - type: textarea
+    id: mockups
+    attributes:
+      label: Mockups/Examples
+      description: If applicable, add mockups, sketches, or examples from other applications
+      placeholder: Paste screenshots, links to examples, or drag & drop mockup files here
+
+  - type: textarea
+    id: technical-considerations
+    attributes:
+      label: Technical Considerations
+      description: Any technical details, constraints, or implementation ideas you'd like to share
+      placeholder: |
+        - Should use Canvas API for...
+        - Could integrate with...
+        - Performance considerations...
+        - Browser compatibility...
+
+  - type: checkboxes
+    id: implementation
+    attributes:
+      label: Implementation Scope
+      description: What aspects of this feature would need to be implemented?
+      options:
+        - label: New UI components
+        - label: Canvas API integration
+        - label: State management changes
+        - label: File format support
+        - label: Performance optimizations
+        - label: Documentation updates
+        - label: Tests
+
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: Estimated Complexity
+      description: How complex do you think this feature would be to implement?
+      options:
+        - Simple - Small UI change or minor feature
+        - Medium - New component or significant feature addition
+        - Complex - Major architectural changes or advanced algorithms
+        - Unknown - Not sure about implementation complexity
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Add any other context, links, or examples about the feature request
+      placeholder: |
+        - Related GitHub issues: #
+        - Similar features in other tools: 
+        - Research links:
+        - Community feedback:
+
+  - type: checkboxes
+    id: contributing
+    attributes:
+      label: Contributing
+      description: Would you be interested in contributing to implement this feature?
+      options:
+        - label: I would be willing to submit a pull request to implement this feature
+          required: false
+        - label: I would be willing to help with testing and feedback
+          required: false
+        - label: I would be willing to help with documentation
+          required: false
