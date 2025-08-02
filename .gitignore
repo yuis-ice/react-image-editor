@@ -170,3 +170,6 @@ tramp
 *.njsproj
 *.sln
 *.sw?
+
+# Qiita articles (not to be committed)
+articles/
